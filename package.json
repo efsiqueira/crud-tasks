@@ -1,0 +1,17 @@
+{
+  "name": "crud-tasks",
+  "type": "module",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch  src/server.js",
+    "import:csv": "node src/streams/import-csv.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "csv-parse": "^6.1.0"
+  }
+}
